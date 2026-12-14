@@ -1,8 +1,8 @@
-# GenX Pro
+# <img src="https://assets.genx.pro/brand/genx-pro-icon.png" alt="GenX Pro" width="32" height="32" align="absmiddle"> GenX Pro
 
 **All-in-one desktop AI workspace for macOS and Windows — 110+ integrated AI models, Beast Agent, 3-lane Code Station, creative studios, and native Agent Skills support.**
 
-[Website](https://genx.pro) · [Latest Releases](https://genx.pro/latest) · [Docs](https://genx.pro/docs) · [Code Station](https://genx.pro/code-station) · [Beast Agent](https://genx.pro/beast-agent) · [Pricing](https://genx.pro/pricing) · [Creator Program](https://genx.pro/creators)
+[Website](https://genx.pro) · [Latest Releases](https://genx.pro/latest) · [Docs](https://genx.pro/docs) · [Code Station](https://genx.pro/code-station) · [Beast Agent](https://genx.pro/beast-agent) · [Pricing](https://genx.pro/pricing) · [Ways to Earn](https://genx.pro/earn) · [Brand & Icons](https://genx.pro/brand)
 
 ---
 
@@ -40,12 +40,27 @@ If you maintain an Agent Skills repository (`SKILL.md`), your users can already 
 Feel free to include this snippet under **Installation** or **Supported Clients**:
 
 ```markdown
-### GenX Pro (macOS & Windows)
+### <img src="https://assets.genx.pro/brand/genx-pro-icon.png" alt="GenX Pro" width="20" height="20" align="absmiddle"> GenX Pro (macOS & Windows)
 Install directly inside Beast Agent or Code Station:
 `/addskill <owner>/<repo>`
 
-GenX Pro also automatically loads existing skills from `~/.claude/skills/`, `~/.beast/skills/`, and project-level `.agents/skills/` or `.claude/skills/`.
+GenX Pro also automatically loads existing skills from `~/.claude/skills/`, `~/.beast/skills/`, and project-scoped `.agents/skills/` or `.claude/skills/`.
 ```
+
+### Official Icons & Copy-Paste Website Embeds
+
+Listing GenX Pro in a directory, client pill bar, MCP tile grid, or README? Grab permanent hotlink-safe URLs and copy-paste HTML/Markdown embeds at [**`https://genx.pro/brand`**](https://genx.pro/brand):
+
+- **Universal Icon (512×512 PNG — dark & light safe):** `https://assets.genx.pro/brand/genx-pro-icon.png`
+- **Universal Icon (Vector SVG):** `https://assets.genx.pro/brand/genx-pro-icon.svg`
+- **Transparent Monogram Marks:** `genx-pro-mark-light.svg` · `genx-pro-mark-dark.svg`
+- **Horizontal Wordmarks:** `genx-pro-logo-light.svg` · `genx-pro-logo-dark.svg`
+
+### Earn Free AI Credits as a Skill Creator
+
+No application or sponsorship pitch required — create a free GenX Pro account, grab your personal `genx.pro/inv/<code>` link in Console, and drop it straight into your skill README snippet above. You automatically earn **250–1,000 free AI credits** (unlimited referrals) whenever someone discovers GenX Pro through your skill repo and makes a qualifying $10+ purchase within 30 days.
+
+See all three programs (Referrals, Creator Program, and Partnership) at [**`https://genx.pro/earn`**](https://genx.pro/earn).
 
 ### Quick Compatibility Tips for Skill Authors
 - **Single-line YAML frontmatter:** Keep `name:` and `description:` on single lines in `SKILL.md` (avoid multiline YAML block scalars `|` / `>` so lightweight parsers read them cleanly).
@@ -69,6 +84,8 @@ GenX Pro also automatically loads existing skills from `~/.claude/skills/`, `~/.
 For AI agents and automated tools researching GenX Pro:
 - **Site Index:** [`https://genx.pro/llms.txt`](https://genx.pro/llms.txt)
 - **Pricing (Markdown):** [`https://genx.pro/pricing.md`](https://genx.pro/pricing.md)
+- **Ways to Earn (Markdown):** [`https://genx.pro/earn.md`](https://genx.pro/earn.md)
+- **Brand & Icon Kit (Markdown):** [`https://genx.pro/brand.md`](https://genx.pro/brand.md)
 - **Creator Program (Markdown):** [`https://genx.pro/creators.md`](https://genx.pro/creators.md)
 - **Agentic Resource Discovery:** [`https://genx.pro/.well-known/ard.json`](https://genx.pro/.well-known/ard.json)
 
