@@ -10,15 +10,26 @@
 
 GenX Pro natively supports the open [**Agent Skills**](https://agentskills.io) standard (`SKILL.md` with progressive disclosure via `references/` and `scripts/`). Skills written for **Claude Code**, **Codex**, **Cursor**, or **`skills.sh`** run directly inside GenX Pro across **43 chat models from 5 providers** (Anthropic, OpenAI, Google, xAI, Meta) plus **67 image, video, voice, and audio models**.
 
-### Install Any GitHub Skill in GenX Pro
+### Install Official GenX Pro Skills
 
-Type one command inside **Beast Agent** or **Code Station**:
+Run one command inside **Beast Agent** or **Code Station**:
 
 ```text
-/addskill <owner>/<repo>
+/addskill genxhub/skills
 ```
 
-Use `/skills` to browse or toggle installed skills, and `/skill` to invoke one directly.
+Or install from any CLI coding agent via **`skills.sh`**:
+
+```bash
+npx skills add genxhub/skills
+```
+
+- **Repository:** [**`genxhub/skills`**](https://github.com/genxhub/skills) · **Directory:** [**`skills.sh/genxhub/skills`**](https://www.skills.sh/genxhub/skills)
+- **Featured Skill:** [**`brand-kit-studio`**](https://github.com/genxhub/skills/tree/main/skills/brand-kit-studio) — turn a business brief into a complete Light + Dark brand identity, multi-model logo exploration, interactive HTML Brand Book, verified PNG/SVG logos and Open Graph card, plus on-demand packs for social banners, LinkedIn carousel PDFs, and `1080×1920` launch Shorts.
+
+### Install Any Public GitHub Skill in GenX Pro
+
+Type `/addskill <owner>/<repo>` inside **Beast Agent** or **Code Station** to install any `SKILL.md` repository. Use `/skills` to browse or toggle installed skills, and `/skill` to invoke one directly.
 
 ### Supported Skill Paths
 
